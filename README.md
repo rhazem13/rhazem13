@@ -1,21 +1,78 @@
-Backend Engineer at Intella, previously Software Engineer at DP World. I work on real-time communication services and backend integrations, with earlier experience in finance and port operations.
+# Hi, I'm Hazem
 
-I like debugging problems that only appear when more than one instance is running.
+I'm a software engineer in Cairo. I build whole products: the backend, the web or mobile app in front of it, and sometimes a 3D scene that runs in your browser.
 
-## Selected engineering
+**[See my portfolio](https://hazem-ragab.pages.dev/)** · [LinkedIn](https://www.linkedin.com/in/hazem-ragab-mohammed/)
 
-**[Resilient WebSocket Gateway](https://github.com/rhazem13/resilient-ws-gateway)**
+## Things you can open right now
 
-Two TypeScript gateways share session state in Redis. Failure tests kill a connected instance, reconnect through a non-sticky proxy, and verify bounded event replay. The repository includes owner isolation, slow-reader tests, a runnable Docker demo, and measured local load results with explicit limits.
+These are my own projects. They all run in the browser, with nothing to install.
 
-[Implementation](https://github.com/rhazem13/resilient-ws-gateway/blob/main/src/gateway.ts) · [Failure tests](https://github.com/rhazem13/resilient-ws-gateway/blob/main/tests/integration.test.ts) · [Design decisions](https://github.com/rhazem13/resilient-ws-gateway/tree/main/docs) · [Run it](https://github.com/rhazem13/resilient-ws-gateway#try-the-failure-scenario)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://rhazem13.github.io/sekka/"><img src="assets/projects/sikka.jpg" alt="Sikka: a route across the Cairo transit map with its fare and travel time"></a>
+<br><b><a href="https://rhazem13.github.io/sekka/">Sikka</a></b> · <a href="https://github.com/rhazem13/sekka">code</a>
+<br>Cairo's metro, LRT, monorail and BRT on one map. Pick two stations and get the route, time and fare. Works offline.
+</td>
+<td width="50%" valign="top">
+<a href="https://rhazem13.github.io/bahr-house/"><img src="assets/projects/bahr-house.jpg" alt="Bahr House: a living room by the sea in afternoon light"></a>
+<br><b><a href="https://rhazem13.github.io/bahr-house/">Bahr House</a></b> · <a href="https://github.com/rhazem13/bahr-house">code</a>
+<br>Walk through a seaside house before it is built. Move the sun and change the materials.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://rhazem13.github.io/suhail/"><img src="assets/projects/suhail.jpg" alt="Suhail: a mechanical watch taken apart, with its parts labelled"></a>
+<br><b><a href="https://rhazem13.github.io/suhail/">Suhail</a></b> · <a href="https://github.com/rhazem13/suhail">code</a>
+<br>A launch page for an imagined watch. Scroll to take it apart, then engrave a name on it.
+</td>
+<td width="50%" valign="top">
+<a href="https://rhazem13.github.io/easy-road/"><img src="assets/projects/easy-road.jpg" alt="Easy Road: a red sports car on a coast road at sunset"></a>
+<br><b><a href="https://rhazem13.github.io/easy-road/">Easy Road</a></b> · <a href="https://github.com/rhazem13/easy-road">code</a>
+<br>A calm driving game on an endless coast road, at any hour and in any weather.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://rhazem13.github.io/ray-of-ra/"><img src="assets/projects/ray-of-ra.jpg" alt="Ray of Ra: a beam of sunlight bouncing between mirrors in an Egyptian tomb"></a>
+<br><b><a href="https://rhazem13.github.io/ray-of-ra/">Ray of Ra</a></b> · <a href="https://github.com/rhazem13/ray-of-ra">code</a>
+<br>A 3D puzzle. Turn bronze mirrors to lead the sunlight through an Egyptian tomb.
+</td>
+<td width="50%" valign="top">
+<a href="https://rhazem13.github.io/cairo-through-time/"><img src="assets/projects/cairo-through-time.jpg" alt="Cairo Through Time: the modern Cairo riverbank at night"></a>
+<br><b><a href="https://rhazem13.github.io/cairo-through-time/">Cairo Through Time</a></b> · <a href="https://github.com/rhazem13/cairo-through-time">code</a>
+<br>A boat trip on the Nile while the city changes on the bank, from 641 to today.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://rhazem13.github.io/shafaq/"><img src="assets/projects/shafaq.jpg" alt="Shafaq: the view from inside a car on a snowy road under the northern lights"></a>
+<br><b><a href="https://rhazem13.github.io/shafaq/">Shafaq</a></b> · <a href="https://github.com/rhazem13/shafaq">code</a>
+<br>A first-person night drive on an endless snow road. Needs a keyboard or a gamepad.
+</td>
+<td width="50%" valign="top">
+<a href="https://hazem-ragab.pages.dev/"><img src="assets/projects/portfolio.jpg" alt="Hazem's portfolio site: a toy street of shops on a turntable"></a>
+<br><b><a href="https://hazem-ragab.pages.dev/">My portfolio</a></b> · <a href="https://github.com/rhazem13/hazemportfolio-frontend">code</a>
+<br>A toy street you can spin, with the engine room that keeps it running behind the shops.
+</td>
+</tr>
+</table>
 
-**[Authorization boundaries in PromptShare](https://github.com/rhazem13/PromptShare#authentication-and-ownership)**
+## Backend work to read
 
-Server-derived identity and ownership checks for writes, tested against real MongoDB persistence.
+- **[Resilient WebSocket Gateway](https://github.com/rhazem13/resilient-ws-gateway)**: two TypeScript gateways share session state in Redis. The tests kill one of them, and the client reconnects to the other and catches up on the events it missed.
+- **[PromptShare](https://github.com/rhazem13/PromptShare)**: a Next.js app with Google sign-in and MongoDB. Ownership is checked on the server and tested against a real database.
 
-[Implementation](https://github.com/rhazem13/PromptShare/blob/master/app/api/prompt/%5Bid%5D/route.js) · [Persistence tests](https://github.com/rhazem13/PromptShare/blob/master/tests/persistence-authorization.test.js)
+## Experience
 
-Node.js / TypeScript · C# / .NET · Redis · PostgreSQL · Docker · Kubernetes
+- **Intella**, Backend Engineer, April 2026 to now. Real-time voice and messaging services in Node.js and TypeScript.
+- **DP World**, Software Engineer, June 2025 to April 2026. Finance, billing and port operations systems in .NET.
+- **Freelance**, March 2023 to May 2025. Backends with maps, payments and real-time features, from requirements to deployment.
+- **B.Sc. Computer Science**, Suez University, 2023. Ranked first in class.
 
-[Portfolio](https://hazem-ragab.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/hazem-ragab-mohammed/)
+## What I work with
+
+- **Backend:** Node.js, TypeScript, C#, .NET, Python, Flask, Laravel
+- **Web and mobile:** React, Next.js, Angular, Flutter, three.js, WebGL
+- **Data and infrastructure:** PostgreSQL, PostGIS, SQL Server, MongoDB, Redis, Docker, Kubernetes, Azure
