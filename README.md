@@ -28,29 +28,36 @@ These are my own projects. They all run in the browser, with nothing to install.
 <br>A launch page for an imagined watch. Scroll to take it apart, then engrave a name on it.
 </td>
 <td width="50%" valign="top">
+<a href="https://rhazem13.github.io/mazboot/"><img src="assets/projects/mazboot.jpg" alt="Mazboot: a café front at night with its sign lit and tables outside"></a>
+<br><b><a href="https://rhazem13.github.io/mazboot/">Mazboot</a></b> · <a href="https://github.com/rhazem13/mazboot">code</a>
+<br>A café you walk into. Pick from the counter, order, and see it drawn in coffee grounds.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://rhazem13.github.io/easy-road/"><img src="assets/projects/easy-road.jpg" alt="Easy Road: a red sports car on a coast road at sunset"></a>
 <br><b><a href="https://rhazem13.github.io/easy-road/">Easy Road</a></b> · <a href="https://github.com/rhazem13/easy-road">code</a>
 <br>A calm driving game on an endless coast road, at any hour and in any weather.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://rhazem13.github.io/ray-of-ra/"><img src="assets/projects/ray-of-ra.jpg" alt="Ray of Ra: a beam of sunlight bouncing between mirrors in an Egyptian tomb"></a>
 <br><b><a href="https://rhazem13.github.io/ray-of-ra/">Ray of Ra</a></b> · <a href="https://github.com/rhazem13/ray-of-ra">code</a>
 <br>A 3D puzzle. Turn bronze mirrors to lead the sunlight through an Egyptian tomb.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://rhazem13.github.io/cairo-through-time/"><img src="assets/projects/cairo-through-time.jpg" alt="Cairo Through Time: the modern Cairo riverbank at night"></a>
 <br><b><a href="https://rhazem13.github.io/cairo-through-time/">Cairo Through Time</a></b> · <a href="https://github.com/rhazem13/cairo-through-time">code</a>
 <br>A boat trip on the Nile while the city changes on the bank, from 641 to today.
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://rhazem13.github.io/shafaq/"><img src="assets/projects/shafaq.jpg" alt="Shafaq: the view from inside a car on a snowy road under the northern lights"></a>
 <br><b><a href="https://rhazem13.github.io/shafaq/">Shafaq</a></b> · <a href="https://github.com/rhazem13/shafaq">code</a>
 <br>A first-person night drive on an endless snow road. Needs a keyboard or a gamepad.
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://hazem-ragab.pages.dev/"><img src="assets/projects/portfolio.jpg" alt="Hazem's portfolio site: a toy street of shops on a turntable"></a>
 <br><b><a href="https://hazem-ragab.pages.dev/">My portfolio</a></b> · <a href="https://github.com/rhazem13/hazemportfolio-frontend">code</a>
