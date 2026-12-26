@@ -63,6 +63,11 @@ These are my own projects. They all run in the browser, with nothing to install.
 <br><b><a href="https://hazem-ragab.pages.dev/">My portfolio</a></b> · <a href="https://github.com/rhazem13/hazemportfolio-frontend">code</a>
 <br>A toy street you can spin, with the engine room that keeps it running behind the shops.
 </td>
+<td width="50%" valign="top">
+<a href="https://sems.vercel.app/"><img src="assets/projects/sems.jpg" alt="SEMS: a conference site with the organiser's arrivals chart, a QR badge and the programme on a phone"></a>
+<br><b><a href="https://sems.vercel.app/">SEMS</a></b>
+<br>A conference from registration to certificate: QR badges, workshop seats and check-in at the door.
+</td>
 </tr>
 </table>
 
