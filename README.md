@@ -69,6 +69,13 @@ These are my own projects. They all run in the browser, with nothing to install.
 <br>A conference from registration to certificate: QR badges, workshop seats and check-in at the door.
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://rhazem13.github.io/daffa/"><img src="assets/projects/daffa.jpg" alt="Daffa: a delivery company's day on a dashboard, with the driver's app beside it"></a>
+<br><b><a href="https://rhazem13.github.io/daffa/">Daffa</a></b>
+<br>A system for delivery companies: orders, payroll, cash and vehicles, with an app for drivers.
+</td>
+</tr>
 </table>
 
 ## Backend work to read
